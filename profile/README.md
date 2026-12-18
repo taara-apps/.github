@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="images/taara-banner.png" alt="Taara: small, focused apps for GNOME" width="100%">
+  <img src="images/taara-banner.png" alt="Taara: small, focused apps" width="100%">
 </p>
 
 # Taara
 
-Small, focused apps for the GNOME desktop. Free, open source, and they keep your files on your computer.
+Small, focused apps. Free, open source, and they keep your files on your computer or device.
 
 Every Taara app does one job well, follows the GNOME Human Interface Guidelines, works offline, and stores your data in standard files you can open anywhere.
 
