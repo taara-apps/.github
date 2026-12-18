@@ -16,8 +16,10 @@ Website: **[taara-apps.github.io](https://taara-apps.github.io/)**
 | --- | --- | --- | --- | --- |
 | <img src="images/raag.png" width="48" alt=""> | [Raag](https://taara-apps.github.io/raag/) | Play your music | **Out now**, version 0.2.2 | [Download](https://github.com/taara-apps/raag/releases/latest) · [Code](https://github.com/taara-apps/raag) |
 | <img src="images/din.png" width="48" alt=""> | [Din](https://taara-apps.github.io/din/) | Plan your days | **Out now**, version 1.0 | [Download](https://github.com/taara-apps/din/releases/latest) · [Code](https://github.com/taara-apps/din) |
+| <img src="images/peti.png" width="48" alt=""> | [Peti](https://taara-apps.github.io/apps/peti/) | Small tools, right in your browser | **Out now** | [Open](https://taara-apps.github.io/peti/) · [Code](https://github.com/taara-apps/peti) |
 | <img src="images/yaad.png" width="48" alt=""> | Yaad | Keep your photos close | Planned | |
 | <img src="images/panna.png" width="48" alt=""> | Panna | Write, sketch and plan in one place | Planned | |
+| <img src="images/lekha.png" width="48" alt=""> | Lekha | Keep track of your money | Planned | |
 
 ## Get involved
 
