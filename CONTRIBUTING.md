@@ -5,22 +5,21 @@ Thank you for helping. Taara apps are small, so every contribution matters.
 ## Before you start
 
 - For anything bigger than a small fix, open an issue first so we can agree on the approach.
-- Every app follows the GNOME Human Interface Guidelines and the Taara design system in its `design/` folder. Use the libadwaita widgets each component guide names, and don't add custom colours, fonts or title bars.
+- The Linux apps follow the GNOME Human Interface Guidelines and Taara's own design, which the [guidelines](https://taara-apps.github.io/#/guidelines) explain. Use Taara's colours and font, and don't add others.
 - Taara apps work offline, never send data anywhere without the person asking, and keep files in standard formats.
 
 ## Building an app
 
-Each repository's README explains how to build it. In short:
+Raag and Yaad are written in Rust and Din in Python, all with GTK 4 and libadwaita. Peti is plain HTML, CSS and JavaScript.
 
-1. Install GNOME Builder, or `flatpak-builder` with the GNOME SDK.
-2. Clone the repository and open it in Builder, or build the development manifest in `build-aux/`.
-3. Run the tests and linters listed in the README before sending a change.
+1. Clone the app's repository. Its README says what you need and how to run it.
+2. Run the tests and checks it lists before you send a change.
 
 ## Sending a change
 
 1. Fork the repository and create a branch for your change.
 2. Keep each pull request to one change, with a clear title and a short description of what and why.
-3. Make sure the app builds, the tests pass, and any new interface follows the design system.
+3. Make sure the app builds, the tests pass, and anything new on screen follows the design.
 4. Be patient: Taara is maintained in spare time.
 
 ## Translations and design
